@@ -1,0 +1,11 @@
+# 识谱 + OCR 环境（.venv-omr）
+# Python 3.11。homr 首次运行会自动下载约 155 MB 的 ONNX 权重。
+#
+# 版本说明：
+#   homr 固定 0.7.x —— 其内部 API 在 minor 版本间有调整，本项目按 0.7 的
+#     音乐符号 token 流解析日志（见 src/omr.py 的 homr_systems）。
+#   PyMuPDF 固定 1.24.x —— 1.25 起部分页面渲染接口行为变化，拆页 300 DPI 需要旧行为。
+
+homr[cpu]~=0.7.0
+PyMuPDF~=1.24.14
+rapidocr>=3.0,<4.0

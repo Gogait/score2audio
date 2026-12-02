@@ -1,0 +1,4 @@
+# 渲染 + GUI 环境（.venv）
+# Python 3.11；tkinter 随官方安装包提供，无需额外安装
+numpy>=2.0,<3.0
+tkinterdnd2>=0.4,<1.0

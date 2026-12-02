@@ -1,0 +1,26 @@
+# 统一以 LF 入库；Windows 批处理检出为 CRLF，避免 cmd 解析异常
+* text=auto eol=lf
+
+# 批处理含中文提示，必须保持在系统代码页（GBK/936）才能在 cmd 里正确解析。
+# 仓库内以 UTF-8 存储（GitHub 网页显示正常），检出时自动转回 GBK。
+*.cmd text eol=crlf working-tree-encoding=GBK
+*.bat text eol=crlf working-tree-encoding=GBK
+*.ps1 text eol=crlf
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+
+# 二进制/资产不参与文本转换
+*.exe binary
+*.dll binary
+*.sf2 binary
+*.sfz binary
+*.onnx binary
+*.mp3 binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.pdf binary

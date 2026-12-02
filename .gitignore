@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────────────────────
+# score2audio — 仓库只收源码与文档，二进制/模型/产物一律本地化
+# ─────────────────────────────────────────────────────────────
+
+# ── Python 运行时与虚拟环境（.venv-omr 内含 AGPL 模型权重，禁止入仓）──
+.python311/
+.venv/
+.venv-omr/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ── 运行时二进制与音源（834 MB，走本地部署，见 README §5）──
+vendor/
+bin/
+*.exe
+*.dll
+*.sf2
+*.sfz
+*.onnx
+*.pt
+*.pth
+
+# ── 用户产物与中间缓存 ──
+out/
+cache/
+work3/
+tmp/
+temp/
+*.log
+启动错误.log
+t.mid
+
+# ── 参考资料：只保留自写的报告，第三方 clone / 产物不入仓 ──
+refs/SMT/
+refs/SMT-legacy/
+refs/smt-试跑/
+refs/smt-weights/
+refs/oemer-渲染结果/
+
+# ── 本机配置与编辑器 ──
+gui_config.json
+.vscode/
+.idea/
+*.swp
+
+# ── 系统垃圾 ──
+Thumbs.db
+desktop.ini
+.DS_Store
